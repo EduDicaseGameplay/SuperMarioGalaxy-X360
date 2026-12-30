@@ -4,7 +4,7 @@
 
 An unofficial native port of Super Mario Galaxy to the Xbox 360 (RGH/JTAG consoles). It is not an emulator: the game's program is statically recompiled and runs as an Xbox 360 executable.
 
-**Status: work in progress.** There is no download yet.
+**Status: work in progress.** Current version: 0.3.2 (December 30, 2026). There is no download yet.
 
 ## Screenshots
 
@@ -19,16 +19,27 @@ Captured on a real Xbox 360, version 0.3.0.
 ## Features
 
 - Native 1280x720 rendering, with lower resolutions available in the menu
-- 60 FPS target; one 7.5-minute console session had a median of 59.7 FPS
+- 60 FPS target; an 8-minute console session of version 0.3.2 had a median of 59.9 FPS, with the drops below 55 only while loading
 - Xbox 360 controls and button prompts, with remappable buttons
 - The Wii Remote spin and pointer adapted to the controller
 - English, Spanish, French and Brazilian Portuguese
 - Saving, vibration and an in-game settings menu
 
+## Latest changes
+
+**0.3.2**
+- Fixed a very short sound dropout that repeated every 47 seconds. No dropouts during play in the last console session.
+
+**0.3.1**
+- Steadier frame rate in the castle area, now at 60 FPS on the console
+- Cleaner sound, and the Wii Remote speaker sounds now play through the TV
+- Cleaner picture in the story movies and on distant fences
+- Reworked vibration (not yet confirmed on the console)
+
 ## What has been tested
 
-- **On a real console:** the opening part of the game.
-- **In an emulator (Xenia):** all 116 missions load and run in short automated tests.
+- **On a real console (0.3.2):** from the title screen to the start of the Gateway Galaxy, without crashes.
+- **In an emulator (Xenia, 0.3.1):** all 116 missions load and run in short automated tests.
 - A full playthrough has not been done yet.
 
 ## Game files
